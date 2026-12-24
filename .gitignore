@@ -1,0 +1,6 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*~
+# generated vector-logo output (superseded by provided logos)
+tools/generated/
